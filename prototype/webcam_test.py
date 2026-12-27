@@ -1,5 +1,5 @@
 import cv2
-
+# Initialize the webcam
 cap = cv2.VideoCapture(0)
 
 while True:
